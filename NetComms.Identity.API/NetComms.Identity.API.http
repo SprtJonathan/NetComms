@@ -1,0 +1,6 @@
+@NetComms.Identity.API_HostAddress = http://localhost:5115
+
+GET {{NetComms.Identity.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

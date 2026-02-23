@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="NetComms.Client/NetComms.Client.Android/NetComms.Client.Android.csproj" Id="62627ef0-3536-429c-b92a-1af5af946bcc" />
+  <Project Path="NetComms.Client/NetComms.Client.Browser/NetComms.Client.Browser.csproj" Id="d19858f1-0297-40e9-b601-a0c217494c94" />
+  <Project Path="NetComms.Client/NetComms.Client.Desktop/NetComms.Client.Desktop.csproj" Id="92a3d9df-326d-4223-bb04-72ca2f47b5fa" />
+  <Project Path="NetComms.Client/NetComms.Client.iOS/NetComms.Client.iOS.csproj" Id="d33c1f01-828a-4cea-8b1d-c1692449d9c7" />
+  <Project Path="NetComms.Client/NetComms.Client/NetComms.Client.csproj" Id="4bf8536c-6c51-4920-ab5f-3eecdaaf2786" />
+  <Project Path="NetComms.Core/NetComms.Core.csproj" />
+  <Project Path="NetComms.Identity.API/NetComms.Identity.API.csproj" />
+  <Project Path="NetComms.Infrastructure/NetComms.Infrastructure.csproj" />
+  <Project Path="NetComms.Server.API/NetComms.Server.API.csproj" />
+</Solution>

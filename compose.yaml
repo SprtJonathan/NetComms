@@ -1,0 +1,7 @@
+﻿services:
+  netcomms.identity.api:
+    image: netcomms.identity.api
+    build:
+      context: .
+      dockerfile: NetComms.Identity.API/Dockerfile
+
